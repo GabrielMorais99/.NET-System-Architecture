@@ -1,5 +1,6 @@
 # .NET System Architecture
 
+[![CI](https://github.com/GabrielMorais99/.NET-System-Architecture/actions/workflows/ci.yml/badge.svg)](https://github.com/GabrielMorais99/.NET-System-Architecture/actions/workflows/ci.yml)
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4)](https://dotnet.microsoft.com/)
 [![Architecture](https://img.shields.io/badge/architecture-Clean%20Architecture-blue)](#arquitetura-inicial)
 [![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)](#roadmap)
